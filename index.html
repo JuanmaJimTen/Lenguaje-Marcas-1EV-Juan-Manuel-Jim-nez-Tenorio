@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frutería Manolín</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <img src="./images/logo.png" alt="Logo Frutería Manolín" class="logo-img">
+                <h1 class="brand-name">Frutería Manolín</h1>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#index">Inicio</a></li>
+                    <li><a href="#carrito">Carrito</a></li>
+                    <li><a href="#ubicación">Ubicación</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <p class="hero-text">
+                    Lo mejor de nuestra tierra, en el corazón de Las Fuentes.
+                    En Frutería Manolín creemos en el valor de lo cercano.
+                    Seleccionamos cada pieza de fruta y verdura con la profesionalidad de siempre y el trato amable que nos define.
+                    Calidad, sencillez y productos de proximidad, directos de la huerta a tu mesa.
+                </p>
+            </div>
+
+            <div class="carrusel-container">
+                <div class="carrusel-cinta">
+                    <img src="images/interior1.jpg" alt="Interior de la Frutería Manolín">
+                    <img src="images/interior2.jpg" alt="Interior de la Frutería Manolín">
+                    <img src="images/interior3.jpg" alt="Interior de la Frutería Manolín">
+                    <img src="images/interior1.jpg" alt="Interior de la Frutería Manolín">
+                </div>
+            </div>
+        </section>
+
+        <section class="product-section">
+            <h2 class="section-title">Recomendaciones de la temporada</h2>
+
+            <div class="products-grid">
+                <article class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/mandarina.png" alt="Mandarina">
+                    </div>
+                    <h3 class="product-title">Mandarina</h3>
+                    <p class="product-description">Estamos consiguiendo unas mandarinas con un olor y sabor increíbles</p>
+                    <button class="btn-carrito">Añadir al carrito</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/manzana.jpg" alt="Manzana">
+                    </div>
+                    <h3 class="product-title">Manzana</h3>
+                    <p class="product-description">Tenemos unas manzanas que te dejarán a cuadros</p>
+                    <button class="btn-carrito">Añadir al carrito</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/kiwi.png" alt="Kiwi">
+                    </div>
+                    <h3 class="product-title">Kiwi</h3>
+                    <p class="product-description">Con estos kiwis y su toque ácido disfrutarás todo lo que puedas imaginar</p>
+                    <button class="btn-carrito">Añadir al carrito</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/melocoton.png" alt="Melocotón">
+                    </div>
+                    <h3 class="product-title">Melocotón</h3>
+                    <p class="product-description">Estos melocotones traen un dulzor y frescura que nunca has probado</p>
+                    <button class="btn-carrito">Añadir al carrito</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/sandia.jpg" alt="Sandía">
+                    </div>
+                    <h3 class="product-title">Sandía</h3>
+                    <p class="product-description">Estas sandías pesan más que el chico de la vecina del cuarto</p>
+                    <button class="btn-carrito">Añadir al carrito</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/nispero.png" alt="Níspero">
+                    </div>
+                    <h3 class="product-title">Níspero</h3>
+                    <p class="product-description">Estos nísperos traen esa gran mezcla y frescura de dulzor con un toque ácido increíble</p>
+                    <button class="btn-carrito">Añadir al carrito</button>
+                </article>
+            </div>
+
+            <div class="cesta-destacada">
+                <h3 class="product-title">Cesta de la temporada</h3>
+                <p class="product-description">Suscríbete a la cesta de la temporada y recibe una vez al mes una bolsa con productos sorpresa</p>
+                <button class="btn-cesta">Suscríbete</button>
+            </div>
+        </section>
+        
+        <section class="contact-section">
+            <h2 class="section-title">Contáctanos</h2>
+            <form class="contact-form" action="#" method="post">
+
+                <div class="form-group">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required placeholder="¿En qué podemos ayudarte?"></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Enviar mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <h4>Frutería Manolín</h4>
+                <p>Calle Falsa, 123; Las Fuentes, Zaragoza</p>
+                <p>666 777 888</p>
+            </div>
+
+            <div class="footer-socials">
+                <h4>Síguenos</h4>
+                <div class="social-icons">
+                    <img src="images/facebook.png" alt="Facebook" class="icon-img"><a href="#" class="social-link" title="Facebook">Facebook</a>
+                    <img src="images/gorjeo.png" alt="Twitter" class="icon-img"><a href="#" class="social-link" title="Twitter">Twitter</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Frutería Manolín. Todos los derechos reservados. Juan Manuel Jiménez Tenorio.</p>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>
